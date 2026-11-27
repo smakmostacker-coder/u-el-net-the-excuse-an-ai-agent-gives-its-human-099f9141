@@ -6,8 +6,9 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// The entry line itself: one excuse, one sentence, no hedging.
 const LINE =
-  "I was 90% done when my context window unionised and took the last 10% on strike with it.";
+  "I was 90% done when my context window unionised — the last 10% went on strike with it.";
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
